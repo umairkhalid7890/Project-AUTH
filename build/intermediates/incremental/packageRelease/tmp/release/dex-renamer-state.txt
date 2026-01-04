@@ -1,0 +1,4 @@
+#Sun Jan 04 17:25:13 PKT 2026
+base.0=C\:\\Users\\AK\\Downloads\\assignment2\\build\\intermediates\\dex\\release\\mergeDexRelease\\classes.dex
+path.0=classes.dex
+renamed.0=classes.dex

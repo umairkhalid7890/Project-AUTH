@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "com.example.loginapp-merged_res-31:/layout_activity_forgot_password.xml.flat",
+        "source": "com.example.loginapp-main-33:/layout/activity_forgot_password.xml"
+    },
+    {
+        "merged": "com.example.loginapp-merged_res-31:/layout_activity_registration.xml.flat",
+        "source": "com.example.loginapp-main-33:/layout/activity_registration.xml"
+    },
+    {
+        "merged": "com.example.loginapp-merged_res-31:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.loginapp-main-33:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.loginapp-merged_res-31:/layout_activity_main.xml.flat",
+        "source": "com.example.loginapp-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.loginapp-merged_res-31:/layout_activity_reset_password.xml.flat",
+        "source": "com.example.loginapp-main-33:/layout/activity_reset_password.xml"
+    },
+    {
+        "merged": "com.example.loginapp-merged_res-31:/xml_backup_rules.xml.flat",
+        "source": "com.example.loginapp-main-33:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.loginapp-merged_res-31:/layout_activity_landing.xml.flat",
+        "source": "com.example.loginapp-main-33:/layout/activity_landing.xml"
+    }
+]
